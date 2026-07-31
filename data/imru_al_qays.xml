@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="ara">مطلع معلقة امرئ القيس</title>
+        <author>
+          <persName xml:lang="ara">امرؤ القيس بن حُجر الكندي</persName>
+        </author>
+        <respStmt>
+          <resp>TEI Encoder</resp>
+          <name>Aya Meryem</name>
+        </respStmt>
+      </titleStmt>
+      
+      <publicationStmt>
+        <publisher>Arabic TEI Practice Corpus</publisher>
+        <date when="2026">2026</date>
+        <availability>
+          <p>Distributed under a Creative Commons Attribution 4.0 International License.</p>
+        </availability>
+      </publicationStmt>
+      
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="ara">ديوان امرئ القيس</title>
+          <author>امرؤ القيس</author>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+
+  <text xml:lang="ara" dir="rtl">
+    <body>
+      <div type="poem" subtype="muallaqa">
+        <head>معلقة امرئ القيس (قفا نبك)</head>
+        
+        <!-- first verse -->
+        <lg type="bayt" n="1">
+          <l type="sadr">
+            قِفَا نَبْكِ مِنْ ذِكْرَى حَبِيبٍ وَمَنْزِلِ
+          </l>
+          <l type="ajuz">
+            بِسِقْطِ <placeName key="Al-Liwa">اللِّوَى</placeName> بَيْنَ <placeName key="Al-Dakhul">الدَّخُولِ</placeName> فَحَوْمَلِ
+          </l>
+        </lg>
+        
+        <!-- second verse-->
+        <lg type="bayt" n="2">
+          <l type="sadr">
+            فَتُوْضِحَ فَالْمِقْرَاةِ لم يَعْفُ رَسْمُهَا
+          </l>
+          <l type="ajuz">
+            لِمَا نَسَجَتْهَا مِنْ جَنُوبٍ وَشَمْأَلِ
+          </l>
+        </lg>
+        
+        <!-- grammatical comment and analysis of the first verse -->
+        <note type="grammatical_commentary">
+          يحتوي البيت الأول على فعل الأمر 
+          <term type="verb" xml:id="qifa">قِفَا</term> 
+          وهو موجه للرفيقين على مذهب العرب في الخطاب، ويتضمن الاستشهاد بأسماء الأماكن الجغرافية في صحراء شبه الجزيرة العربية.
+        </note>
+      </div>
+    </body>
+  </text>
+
+</TEI>
