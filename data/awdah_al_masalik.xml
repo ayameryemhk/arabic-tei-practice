@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="ara">أوضح المسالك إلى ألفية ابن مالك - باب الكلام وما يتألف منه</title>
+        <author>
+          <persName xml:lang="ara">جمال الدين ابن هشام الأنصاري</persName>
+        </author>
+        <respStmt>
+          <resp>TEI Data Modeling &amp; Markup</resp>
+          <name>Aya Meryem Hadj Abdelkader</name>
+        </respStmt>
+      </titleStmt>
+      
+      <publicationStmt>
+        <publisher>Arabic Digital Humanities Repository</publisher>
+        <date when="2026">2026</date>
+        <availability>
+          <p>Open Access under CC BY 4.0 International License.</p>
+        </availability>
+      </publicationStmt>
+      
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="ara">أوضح المسالك إلى ألفية ابن مالك</title>
+          <author>ابن هشام الأنصاري (ت 761 هـ)</author>
+          <editor>محمد محيي الدين عبد الحميد</editor>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+
+  <text xml:lang="ara" dir="rtl">
+    <body>
+      <div type="chapter" n="1">
+        <head>باب الكلام وما يتألف منه</head>
+        
+        <!-- الفقرة الأولى: تعريف الكلام -->
+        <p>
+          القول في <term type="concept" xml:id="kalam">الكلام</term>: 
+          هو اللفظ المفيد فائدة يحسن السكوت عليها، ونعني باللفظ الصوت المشتمل على بعض الحروف الهجائية.
+        </p>
+        
+        <!-- الشاهد الشعري من الألفية -->
+        <cit type="shahid_alfiyya">
+          <quote>
+            <lg type="bayt">
+              <l type="sadr">كَلَامُنَا لَفْظٌ مُفِيدٌ كَاسْتَقِمْ</l>
+              <l type="ajuz">وَاسْمٌ وَفِعْلٌ ثُمَّ حَرْفٌ الْكَلِمْ</l>
+            </lg>
+          </quote>
+          <bibl>
+            <persName>ابن مالك</persName> - <title xml:lang="ara">الخلاصة (الألفية)</title>
+          </bibl>
+        </cit>
+        
+        <!-- تقسيم أجزاء الكلام -->
+        <div type="section" n="1.1">
+          <head>أقسام الكلمة</head>
+          <p>
+            وأجزاؤه التي يتألف منها ثلاثة:
+            <list type="grammatical_terms">
+              <item>
+                <term type="part_of_speech" xml:id="ism">الاسم</term>: 
+                وهو ما دل على معنى في نفسه غير مقترن بزمان.
+              </item>
+              <item>
+                <term type="part_of_speech" xml:id="fil">الفعل</term>: 
+                وهو ما دل على معنى في نفسه واقترن بأحد الأزمنة الثلاثة.
+              </item>
+              <item>
+                <term type="part_of_speech" xml:id="harf">الحرف</term>: 
+                وهو ما دل على معنى في غيره.
+              </item>
+            </list>
+          </p>
+        </div>
+        
+        <!-- ملاحظة نحوية حول الاختلاف المذهبي -->
+        <note type="scholarly_commentary" resp="#encoder">
+          يشير ابن هشام إلى التقسيم الثلاثي المعتمد عند مدرسة 
+          <placeName key="Basra">البصرة</placeName> و<placeName key="Kufa">الكوفة</placeName> 
+          متأثراً بحدّ <persName key="Sibawayh">سيبويه</persName> في الكتاب.
+        </note>
+      </div>
+    </body>
+  </text>
+  
+</TEI>
