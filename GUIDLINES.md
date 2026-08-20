@@ -1,18 +1,26 @@
-# TEI P5 Encoding Guidelines for Classical Arabic Grammar Texts
+# TEI P5 Encoding Guidelines for Classical Arabic Texts
 
 ## 1. Overview & Scope
-This document outlines the TEI P5 encoding choices for digital editions of classical Arabic grammatical treatises (e.g., *Awḍaḥ al-Masālik*).
 
-## 2. Terminology Normalization (`xml:id`)
-* All grammatical terms (`<term>`) MUST map to a defined category in the taxonomy (`#term_kalam`, `#term_ism`, `#term_fil`, `#term_harf`).
-* Attribute usage: `<term ana="#term_ism">الاسم</term>`
+This document describes the basic TEI P5/XML encoding decisions used in the practice projects in this repository.
 
-## 3. Structural & Poetic Quotes (*Shawahid*)
-* Evidentiary verses (*Shawahid*) embedded within prose MUST be wrapped in `<cit><quote><lg>`:
-  * `<lg type="bayt">`: Complete verse.
-  * `<l type="sadr">`: First hemistich.
-  * `<l type="ajuz">`: Second hemistich.
+The repository currently contains examples from two types of classical Arabic texts:
 
-## 4. Entity Linking & Authorities
-* **Persons:** Wrap scholars in `<persName corresp="#pers_id">`. All IDs resolved in `<listPerson>` in `<back>`.
-* **Places:** Wrap schools/regions in `<placeName corresp="#place_id">`. All IDs resolved in `<listPlace>`.
+- Classical Arabic poetry, represented through selections from *Mu'allaqat Imru' al-Qays*.
+- Classical Arabic linguistic and grammatical prose, represented through a passage from *Awdah al-Masalik ila Alfiyyat Ibn Malik*.
+
+These guidelines document the current encoding practices used in the repository. They may be refined as my understanding of TEI P5 and digital text modeling develops.
+
+## 2. TEI Document Structure
+
+Each encoded text follows the general TEI document structure:
+
+- `<TEI>` serves as the root element.
+- `<teiHeader>` contains metadata and information about the source and encoding.
+- `<text>` contains the encoded textual content.
+- `<body>` contains the main body of the text.
+
+The `xml:lang` attribute is used to identify Arabic text:
+
+```xml
+<text xml:lang="ara" dir="rtl">
