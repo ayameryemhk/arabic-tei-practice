@@ -9,7 +9,7 @@
           <persName xml:lang="ara">جمال الدين ابن هشام الأنصاري</persName>
         </author>
         <respStmt>
-          <resp>TEI Data Modeling &amp; Markup</resp>
+          <resp>TEI/XML Encoding</resp>
           <name>Aya Meryem Hadj Abdelkader</name>
         </respStmt>
       </titleStmt>
@@ -30,6 +30,15 @@
         </bibl>
       </sourceDesc>
     </fileDesc>
+    <encodingDesc>
+        <projectDesc>
+            <p xml:lang="en">
+              This project documents my practice in TEI/XML encoding using
+              an Arabic linguistic text. The encoding focuses on textual
+              structure, metadata, terminology, quotations, and named entities.
+            </p>
+        </projectDesc>
+    </encodingDesc>
   </teiHeader>
 
   <text xml:lang="ara" dir="rtl">
@@ -59,27 +68,27 @@
         <!-- تقسيم أجزاء الكلام -->
         <div type="section" n="1.1">
           <head>أقسام الكلمة</head>
-          <p>
-            وأجزاؤه التي يتألف منها ثلاثة:
-            <list type="grammatical_terms">
-              <item>
-                <term type="part_of_speech" xml:id="ism">الاسم</term>: 
-                وهو ما دل على معنى في نفسه غير مقترن بزمان.
-              </item>
-              <item>
-                <term type="part_of_speech" xml:id="fil">الفعل</term>: 
-                وهو ما دل على معنى في نفسه واقترن بأحد الأزمنة الثلاثة.
-              </item>
-              <item>
-                <term type="part_of_speech" xml:id="harf">الحرف</term>: 
-                وهو ما دل على معنى في غيره.
-              </item>
-            </list>
-          </p>
-        </div>
+          <p>وأجزاؤه التي يتألف منها ثلاثة:</p>
+
+        <list type="grammatical_terms">
+          <item>
+            <term type="part_of_speech" xml:id="ism">الاسم</term>: 
+            وهو ما دل على معنى في نفسه غير مقترن بزمان.
+          </item>
+          
+          <item>
+            <term type="part_of_speech" xml:id="fil">الفعل</term>: 
+            وهو ما دل على معنى في نفسه واقترن بأحد الأزمنة الثلاثة.
+          </item>
+          
+          <item>
+            <term type="part_of_speech" xml:id="harf">الحرف</term>: 
+            وهو ما دل على معنى في غيره.
+          </item>
+        </list>
         
         <!-- ملاحظة نحوية حول الاختلاف المذهبي -->
-        <note type="scholarly_commentary" resp="#encoder">
+        <note type="scholarly_commentary">
           يشير ابن هشام إلى التقسيم الثلاثي المعتمد عند مدرسة 
           <placeName key="Basra">البصرة</placeName> و<placeName key="Kufa">الكوفة</placeName> 
           متأثراً بحدّ <persName key="Sibawayh">سيبويه</persName> في الكتاب.
